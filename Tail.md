@@ -1,5 +1,5 @@
 # Instructions
-First equip the main tail you want to wear in primarily the ''Tail Strap'' slot in your wardrobe. Type "**/bcar tail1**" in the chat to save the main tail.  
+First equip the main tail you want to wear in primarily the "**Tail Strap**" slot in your wardrobe. Type "**/bcar tail1**" in the chat to save the main tail.  
 For your tail to wag follow the same steps and equip a different type of tail to use as your secondary. Type "**/bcar tail2**" in the chat to save the secondary tail.
 
 ## Commands:
