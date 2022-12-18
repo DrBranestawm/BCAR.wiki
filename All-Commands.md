@@ -1,4 +1,6 @@
 ## Genaral Commands
+/bcar arousalhelp - Opens arousal instructions and commands page.  
+/bcar expressionhelp - Opens expression instructions and commands page.  
 /bcar changeog - Shows the [BCAR changelog](https://github.com/DrBranestawm/BCAR/blob/main/script/changelog.md).  
 /bcar help - Opens this help window.  
 /bcar status - Opens the status window.  
@@ -15,23 +17,31 @@
 /bcar ear1 - Saves the primary ears.  
 /bcar ear2 - Saves the secondary ears.  
 /bcar earon - Enables the ear wiggling on.  
-/bcar earoff - Disables the ear wiggling off.  
+/bcar earoff - Disables the ear wiggling off. 
+/bcar eardelete - Removes the ears.   
 
 ## [Profiles Commands](https://github.com/DrBranestawm/BCAR/wiki/Profiles)
 /bcar save1 - Saves current setup in Profile1.  
 /bcar save2 - Saves current setup in Profile2.  
+/bcar save3 - Saves current setup in Profile3.  
 /bcar load1 - Loads the setup saved in Profile1.  
 /bcar load2 - Loads the setup saved in Profile2.  
+/bcar load3 - Loads the setup saved in Profile3.  
 /bcar profile1 - Shows which setup is saved in Profile1.  
 /bcar profile2 - Shows which setup is saved in Profile2.  
+/bcar profile3 - Shows which setup is saved in Profile3.  
 
 ## [Tail Commands](https://github.com/DrBranestawm/BCAR/wiki/Tail)
 /bcar tail1 - Saves the primary tail.  
 /bcar tail2 - Saves the secondary tail.  
 /bcar tailon - Enables the tail wagging on.  
 /bcar tailoff - Disbales the tail wagging off.  
+/bcar taildelete - Removes the tail.  
 
 ## [Wing Commands](https://github.com/DrBranestawm/BCAR/wiki/Wing)
+/bcar wing1 - Saves the primary wings.  
+/bcar wing2 - Saves the secondary wings.  
 /bcar wingon - Enables the wing flapping on.  
 /bcar wingoff - Disables the wing flapping off.  
+/bcar wingdelete - Removes the wings.  
 
