@@ -20,7 +20,7 @@
 /bcar earoff - Disables the ear wiggling off.  
 /bcar eardelete - Removes the ears.   
 
-## [Profiles Commands](https://github.com/DrBranestawm/BCAR/wiki/Profiles)
+## [Profile Commands](https://github.com/DrBranestawm/BCAR/wiki/Profile)
 /bcar save1 - Saves current setup in Profile1.  
 /bcar save2 - Saves current setup in Profile2.  
 /bcar save3 - Saves current setup in Profile3.  
