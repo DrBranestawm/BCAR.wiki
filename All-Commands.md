@@ -1,4 +1,4 @@
-## Genaral Commands
+## General Commands
 /bcar arousalhelp - Opens arousal instructions and commands page.  
 /bcar expressionhelp - Opens expression instructions and commands page.  
 /bcar changeog - Shows the [BCAR changelog](https://github.com/DrBranestawm/BCAR/blob/main/script/changelog.md).  
