@@ -7,3 +7,4 @@ For your ears to wiggle follow the same steps and equip a different type of ears
 /bcar ear2 - Saves the secondary ears.  
 /bcar earon - Enables the ear wiggling on.  
 /bcar earoff - Disables the ear wiggling off.  
+/bcar eardelete - Removes the ears.   
