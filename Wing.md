@@ -4,11 +4,30 @@ For your wings to wiggle follow the same steps and equip a different type of win
 To let your wings flap type an emote anything that includes the words "**flaps**" and "**wings**".
 
 ## Commands:  
+/bcar wing1 - Saves the primary wings.  
+/bcar wing2 - Saves the secondary wings.  
 /bcar wingon - Enables the wing flapping on.  
 /bcar wingoff - Disables the wing flapping off.  
+/bcar wingdelete - Removes the wings.  
 
-## Examples:  
+## Examples: 
+### Flapping 
 _*flaps her wings_  
 _*is flapping her wings_  
-_*lets her wings flap_  
-_*spreads her wings, flapping with them_
+_*lets her wings flap_ 
+### Spreading
+_*shows her wings_  
+_*spreads her wings_  
+### Flying
+_*begins to fly_  
+_*starts to flying_  
+### Landing
+_*lands_  
+_*stops flying_ 
+### Retracting 
+_*hides her wings_  
+_*folds her wings_  
+_*retracts her wings_
+
+### Command combinations
+_*spreads her wings, flapping with them_  
