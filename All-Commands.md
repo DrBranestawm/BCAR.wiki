@@ -17,7 +17,7 @@
 /bcar ear1 - Saves the primary ears.  
 /bcar ear2 - Saves the secondary ears.  
 /bcar earon - Enables the ear wiggling on.  
-/bcar earoff - Disables the ear wiggling off. 
+/bcar earoff - Disables the ear wiggling off.  
 /bcar eardelete - Removes the ears.   
 
 ## [Profiles Commands](https://github.com/DrBranestawm/BCAR/wiki/Profiles)
