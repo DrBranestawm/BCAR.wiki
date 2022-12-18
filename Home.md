@@ -4,7 +4,7 @@
 * [All commands](https://github.com/DrBranestawm/BCAR/wiki/All-Commands)
 * [Ears](https://github.com/DrBranestawm/BCAR/wiki/Ear)
 * [Expression](https://github.com/DrBranestawm/BCAR/wiki/Expression)
-* [Profiles](https://github.com/DrBranestawm/BCAR/wiki/Profiles)
+* [Profile](https://github.com/DrBranestawm/BCAR/wiki/Profile)
 * [Tail](https://github.com/DrBranestawm/BCAR/wiki/Tail)
 * [Wings](https://github.com/DrBranestawm/BCAR/wiki/Wing)
 
