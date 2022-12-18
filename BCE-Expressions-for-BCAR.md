@@ -1,1 +1,0 @@
-You can read here how BCE Expressions for BCAR affects BCAR.
