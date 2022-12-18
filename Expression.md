@@ -1,11 +1,18 @@
 # Instructions
-BCAR Expressions is a modified version of [BCE Expressions](https://sidiousious.gitlab.io/bce/#arousalexpressions) and requires [FBC](https://sidiousious.gitlab.io/bce/) to run.  
+BCAR Expressions adds Expressions to [BCE Expressions](https://sidiousious.gitlab.io/bce/#arousalexpressions) and requires [FBC](https://sidiousious.gitlab.io/bce/) to run.  
 With the expression commands you can switch the the usage for Expressions on and off.  
-The automatic expression takes effect on headpets, ear caress, cuddling, spanks.  
 
 ## Commands:
 /bcar expressionon - Turns expression on.  
-/bcar expressionoff - Turns expression off. (Only takes effect after relogging)  
+/bcar expressionoff - Turns expression off.
 
-## Manual Expressions Triggers (incomplete)
-*cackles
+## Automatic Triggers:
+ - Give/get Headpats
+ - Ear Caress
+ - Ear nibble  
+
+## Manual Expressions Triggers 
+*cackles  
+*chuckles  
+*seems|looks confused|curious|suspicious  
+*raises an eyebrow
