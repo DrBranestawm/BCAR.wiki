@@ -35,7 +35,7 @@
 /bcar tail1 - Saves the primary tail.  
 /bcar tail2 - Saves the secondary tail.  
 /bcar tailon - Enables the tail wagging on.  
-/bcar tailoff - Disbales the tail wagging off.  
+/bcar tailoff - Disables the tail wagging off.  
 /bcar taildelete - Removes the tail.  
 
 ## [Wing Commands](https://github.com/DrBranestawm/BCAR/wiki/Wing)
