@@ -7,3 +7,4 @@ For your tail to wag follow the same steps and equip a different type of tail to
 /bcar tail2 - Saves the secondary tail.  
 /bcar tailon - Enables the tail wagging on.  
 /bcar tailoff - Disbales the tail wagging off.  
+/bcar taildelete - Removes the tail.
