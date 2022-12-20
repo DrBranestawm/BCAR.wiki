@@ -1,4 +1,4 @@
-# Welcome to the BCAR+ wiki!
+# Welcome to the BCAR+ Wiki!
 
 ## Table of Contents
 * [All commands](https://github.com/DrBranestawm/BCAR/wiki/All-Commands)
