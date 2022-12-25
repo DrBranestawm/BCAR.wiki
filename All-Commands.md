@@ -20,6 +20,11 @@
 /bcar earoff - Disables the ear wiggling off.  
 /bcar eardelete - Removes the ears.   
 
+## [Gender Commands](https://github.com/DrBranestawm/BCAR/wiki/Gender)
+/bcar male - Lets the reactions refer to the Player as "he".  
+/bcar female - Lets the reactions refer to the Player as "she".  
+/bcar other - Lets the reactions refer to the Player as "they".  
+
 ## [Profile Commands](https://github.com/DrBranestawm/BCAR/wiki/Profile)
 /bcar save1 - Saves current setup in Profile1.  
 /bcar save2 - Saves current setup in Profile2.  
