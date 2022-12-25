@@ -1,7 +1,7 @@
 ## General Commands
 /bcar arousalhelp - Opens arousal instructions and commands page.  
 /bcar expressionhelp - Opens expression instructions and commands page.  
-/bcar changeog - Shows the [BCAR changelog](https://github.com/DrBranestawm/BCAR/blob/main/script/changelog.md).  
+/bcar changelog - Shows the [BCAR changelog](https://github.com/DrBranestawm/BCAR/blob/main/script/changelog.md).  
 /bcar help - Opens this help window.  
 /bcar status - Opens the status window.  
 /bcar earhelp - Opens ear instructions and commands page.  
