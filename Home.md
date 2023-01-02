@@ -1,5 +1,9 @@
 # Welcome to the BCAR+ Wiki!
 
+## What is BCAR+?
+This extension lets your Character react automatically to Actions done to them.
+The ears can wiggle and the tail can wag too. To change the ears wiggle and the tail wag animation see "[Table of Contents](https://github.com/DrBranestawm/BCAR/wiki#table-of-contents)" below.  
+
 ## Table of Contents
 * [All commands](https://github.com/DrBranestawm/BCAR/wiki/All-Commands)
 * [Ears](https://github.com/DrBranestawm/BCAR/wiki/Ear)
