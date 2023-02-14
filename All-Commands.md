@@ -1,4 +1,5 @@
 ## General Commands
+/bcar animalhelp -  Opens animal instructions and commands page.
 /bcar arousalhelp - Opens arousal instructions and commands page.  
 /bcar expressionhelp - Opens expression instructions and commands page.  
 /bcar changelog - Shows the [BCAR changelog](https://github.com/DrBranestawm/BCAR/blob/main/script/changelog.md).  
@@ -12,6 +13,12 @@
 /bcar female - Lets the reactions refer to the Player as "she".  
 /bcar other - Lets the reactions refer to the Player as "they".  
 /bcar reset - Resets the ears, tails and wings to the default settings.
+
+## [Animals Commands](https://github.com/DrBranestawm/BCAR/wiki/Animals)
+/bcar cat - Changes the reactions and sounds to cat realted ones.   
+/bcar dog - Changes the reactions and sounds to dog realted ones.   
+/bcar fox - Changes the reactions and sounds to fox realted ones.   
+/bcar mouse - Changes the reactions and sounds to mouse realted ones.   
 
 ## [Ear Commands](https://github.com/DrBranestawm/BCAR/wiki/Ear)
 /bcar ear1 - Saves the primary ears.  
