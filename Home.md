@@ -6,6 +6,7 @@ The ears can wiggle and the tail can wag too. To change the ears wiggle and the 
 
 ## Table of Contents
 * [All commands](https://github.com/DrBranestawm/BCAR/wiki/All-Commands)
+* [Animals](https://github.com/DrBranestawm/BCAR/wiki/Animals)
 * [Ears](https://github.com/DrBranestawm/BCAR/wiki/Ear)
 * [Expression](https://github.com/DrBranestawm/BCAR/wiki/Expression)
 * [Gender](https://github.com/DrBranestawm/BCAR/wiki/Gender)  
