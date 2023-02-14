@@ -8,6 +8,7 @@
 /bcar earhelp - Opens ear instructions and commands page.  
 /bcar tailhelp - Opens tail instructions and commands page.  
 /bcar winghelp - Opens wing instructions and commands page.  
+/bcar misc - Opens misc instructions and commands page.  
 /bcar profilehelp - Opens profile instructions and commands page.  
 /bcar male - Lets the reactions refer to the Player as "he".  
 /bcar female - Lets the reactions refer to the Player as "she".  
@@ -33,11 +34,10 @@
 /bcar other - Lets the reactions refer to the Player as "they".  
 
 ## [Misc Commands](https://github.com/DrBranestawm/BCAR/wiki/Misc)
-/cum - Lets the player cum instantly.
-/leave - Lets the player leave the room immediately.
-/safewordspecific - Lets the player remove a certain restraint.
-/wardrobe - Opens the wardrobe of the player.
-
+/cum - Lets the player cum instantly.  
+/leave - Lets the player leave the room immediately.  
+/safewordspecific - Lets the player remove a certain restraint.  
+/wardrobe - Opens the wardrobe of the player.  
 
 ## [Profile Commands](https://github.com/DrBranestawm/BCAR/wiki/Profile)
 /bcar save1 - Saves current setup in Profile1.  
