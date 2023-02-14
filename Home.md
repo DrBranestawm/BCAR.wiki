@@ -10,6 +10,7 @@ The ears can wiggle and the tail can wag too. To change the ears wiggle and the 
 * [Ears](https://github.com/DrBranestawm/BCAR/wiki/Ear)
 * [Expression](https://github.com/DrBranestawm/BCAR/wiki/Expression)
 * [Gender](https://github.com/DrBranestawm/BCAR/wiki/Gender)  
+* [Misc](https://github.com/DrBranestawm/BCAR/wiki/Misc)
 * [Profile](https://github.com/DrBranestawm/BCAR/wiki/Profile)
 * [Tail](https://github.com/DrBranestawm/BCAR/wiki/Tail)
 * [Wings](https://github.com/DrBranestawm/BCAR/wiki/Wing)
