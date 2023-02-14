@@ -32,6 +32,13 @@
 /bcar female - Lets the reactions refer to the Player as "she".  
 /bcar other - Lets the reactions refer to the Player as "they".  
 
+## [Misc Commands](https://github.com/DrBranestawm/BCAR/wiki/Misc)
+/cum - Lets the player cum instantly.
+/leave - Lets the player leave the room immediately.
+/safewordspecific - Lets the player remove a certain restraint.
+/wardrobe - Opens the wardrobe of the player.
+
+
 ## [Profile Commands](https://github.com/DrBranestawm/BCAR/wiki/Profile)
 /bcar save1 - Saves current setup in Profile1.  
 /bcar save2 - Saves current setup in Profile2.  
