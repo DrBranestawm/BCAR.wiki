@@ -1,5 +1,5 @@
 ## General Commands
-/bcar animalhelp -  Opens animal instructions and commands page.
+/bcar animalhelp -  Opens animal instructions and commands page.  
 /bcar arousalhelp - Opens arousal instructions and commands page.  
 /bcar expressionhelp - Opens expression instructions and commands page.  
 /bcar changelog - Shows the [BCAR changelog](https://github.com/DrBranestawm/BCAR/blob/main/script/changelog.md).  
