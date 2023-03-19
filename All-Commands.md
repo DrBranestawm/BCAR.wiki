@@ -13,7 +13,8 @@
 /bcar male - Lets the reactions refer to the Player as "he".  
 /bcar female - Lets the reactions refer to the Player as "she".  
 /bcar other - Lets the reactions refer to the Player as "they".  
-/bcar reset - Resets the ears, tails and wings to the default settings.
+/bcar reset - Resets the ears, tails and wings to the default settings.  
+/bcar versions - Shows you the version of BCAR+ you are using.
 
 ## [Animals Commands](https://github.com/DrBranestawm/BCAR/wiki/Animals)
 /bcar cat - Changes the reactions and sounds to cat realted ones.   
