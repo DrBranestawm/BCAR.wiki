@@ -6,6 +6,6 @@ For your tail to wag follow the same steps and equip a different type of tail to
 /bcar tail1 - Saves the primary tail.  
 /bcar tail2 - Saves the secondary tail.  
 /bcar tailwag - Toggles the tail wagging on/off.  
-/bcar tailwagcount - Determines the number of wags.
-/bcar taildelay - Determines the wag speed.
+/bcar tailwagcount - Determines the number of wags.  
+/bcar taildelay - Determines the wag speed.  
 /bcar taildelete - Removes the tail.  
