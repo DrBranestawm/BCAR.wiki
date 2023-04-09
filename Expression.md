@@ -3,8 +3,8 @@ BCAR Expressions adds Expressions to [BCE Expressions](https://sidiousious.gitla
 With the expression commands you can switch the the usage for Expressions on and off.  
 
 ## Commands:
-/bcar expressionon - Turns expression on.  
-/bcar expressionoff - Turns expression off.
+/bcar expression - Toggles expression on/off.  
+/bcar expressions - Toggles expression on/off.  
 
 ## Automatic Triggers:
  - Give/get Headpats
