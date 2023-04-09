@@ -3,8 +3,9 @@ First equip the main tail you want to wear in primarily the "**Tail Strap**" slo
 For your tail to wag follow the same steps and equip a different type of tail to use as your secondary. Type "**/bcar tail2**" in the chat to save the secondary tail.
 
 ## Commands:
-/bcar tail1 - Saves the primary tail. Automatically enables the tail reactions and wag animation.  
+/bcar tail1 - Saves the primary tail.  
 /bcar tail2 - Saves the secondary tail.  
-/bcar tailon - Enables the tail wagging on.  
-/bcar tailoff - Disables the tail wagging off.  
-/bcar taildelete - Removes the tail.
+/bcar tailwag - Toggles the tail wagging on/off.  
+/bcar tailwagcount - Determines the number of wags.
+/bcar taildelay - Determines the wag speed.
+/bcar taildelete - Removes the tail.  
