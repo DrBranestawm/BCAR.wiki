@@ -66,7 +66,7 @@
 /bcar taildelay - Determines the wag speed.
 /bcar taildelete - Removes the tail.  
 
-## [Timer](https://github.com/DrBranestawm/BCAR/wiki/Timer)
+## [Timer Commands](https://github.com/DrBranestawm/BCAR/wiki/Timer)
 /bcar timer - Toggles the timer on/off.  
 
 ## [Wing Commands](https://github.com/DrBranestawm/BCAR/wiki/Wing)
