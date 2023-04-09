@@ -1,6 +1,7 @@
 ## General Commands
 /bcar animalhelp -  Opens animal instructions and commands page.  
 /bcar arousalhelp - Opens arousal instructions and commands page.  
+/bcar emotehelp - Opens emote instructions and commands page.  
 /bcar expressionhelp - Opens expression instructions and commands page.  
 /bcar changelog - Shows the [BCAR changelog](https://github.com/DrBranestawm/BCAR/blob/main/script/changelog.md).  
 /bcar help - Opens this help window.  
@@ -13,6 +14,7 @@
 /bcar male - Lets the reactions refer to the Player as "he".  
 /bcar female - Lets the reactions refer to the Player as "she".  
 /bcar other - Lets the reactions refer to the Player as "they".  
+/bcar timerhelp - Opens timer instructions and commands page.  
 /bcar reset - Resets the ears, tails and wings to the default settings.  
 /bcar versions - Shows you the version of BCAR+ you are using.
 
@@ -25,9 +27,14 @@
 ## [Ear Commands](https://github.com/DrBranestawm/BCAR/wiki/Ear)
 /bcar ear1 - Saves the primary ears.  
 /bcar ear2 - Saves the secondary ears.  
-/bcar earon - Enables the ear wiggling on.  
-/bcar earoff - Disables the ear wiggling off.  
+/bcar earwiggle - Toggles the ear wiggling on/off.  
+/bcar earwigglecount - Determines the number of wiggles.  
+/bcar eardelay - Determines the wiggle speed.  
 /bcar eardelete - Removes the ears.   
+
+## [Emote Commands](https://github.com/DrBranestawm/BCAR/wiki/Emote)
+/bcar emoteear - Toggles ear wiggle emote on/off.  
+/bcar emotetail - Toggles tail wag emote on/off.  
 
 ## [Gender Commands](https://github.com/DrBranestawm/BCAR/wiki/Gender)
 /bcar male - Lets the reactions refer to the Player as "he".  
@@ -54,14 +61,18 @@
 ## [Tail Commands](https://github.com/DrBranestawm/BCAR/wiki/Tail)
 /bcar tail1 - Saves the primary tail.  
 /bcar tail2 - Saves the secondary tail.  
-/bcar tailon - Enables the tail wagging on.  
-/bcar tailoff - Disables the tail wagging off.  
+/bcar tailwag - Toggles the tail wagging on/off.  
+/bcar tailwagcount - Determines the number of wags.
+/bcar taildelay - Determines the wag speed.
 /bcar taildelete - Removes the tail.  
+
+## [Timer](https://github.com/DrBranestawm/BCAR/wiki/Timer)
+/bcar timer - Toggles the timer on/off.  
 
 ## [Wing Commands](https://github.com/DrBranestawm/BCAR/wiki/Wing)
 /bcar wing1 - Saves the primary wings.  
 /bcar wing2 - Saves the secondary wings.  
-/bcar wingon - Enables the wing flapping on.  
-/bcar wingoff - Disables the wing flapping off.  
+/bcar wingflap - Enables the wing flapping on/off.  
+/bcar wingflapcount - Determines the number of flaps.
+/bcar wingdelay - Determines the flap speed.
 /bcar wingdelete - Removes the wings.  
-
