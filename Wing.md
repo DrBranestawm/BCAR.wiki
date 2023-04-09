@@ -6,9 +6,10 @@ To let your wings flap type an emote anything that includes the words "**flaps**
 ## Commands:  
 /bcar wing1 - Saves the primary wings.  
 /bcar wing2 - Saves the secondary wings.  
-/bcar wingon - Enables the wing flapping on.  
-/bcar wingoff - Disables the wing flapping off.  
-/bcar wingdelete - Removes the wings.  
+/bcar wingflap - Enables the wing flapping on/off.  
+/bcar wingflapcount - Determines the number of flaps.  
+/bcar wingdelay - Determines the flap speed.  
+/bcar wingdelete - Removes the wings.    
 
 ## Examples: 
 ### Flapping 
