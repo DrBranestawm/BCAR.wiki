@@ -36,6 +36,10 @@
 /bcar emoteear - Toggles ear wiggle emote on/off.  
 /bcar emotetail - Toggles tail wag emote on/off.  
 
+## [Expression Commands](https://github.com/DrBranestawm/BCAR/wiki/Expression)
+/bcar expression - Toggles expression on/off.  
+/bcar expressions - Toggles expression on/off.  
+
 ## [Gender Commands](https://github.com/DrBranestawm/BCAR/wiki/Gender)
 /bcar male - Lets the reactions refer to the Player as "he".  
 /bcar female - Lets the reactions refer to the Player as "she".  
@@ -62,8 +66,8 @@
 /bcar tail1 - Saves the primary tail.  
 /bcar tail2 - Saves the secondary tail.  
 /bcar tailwag - Toggles the tail wagging on/off.  
-/bcar tailwagcount - Determines the number of wags.
-/bcar taildelay - Determines the wag speed.
+/bcar tailwagcount - Determines the number of wags.  
+/bcar taildelay - Determines the wag speed.  
 /bcar taildelete - Removes the tail.  
 
 ## [Timer Commands](https://github.com/DrBranestawm/BCAR/wiki/Timer)
@@ -73,6 +77,6 @@
 /bcar wing1 - Saves the primary wings.  
 /bcar wing2 - Saves the secondary wings.  
 /bcar wingflap - Enables the wing flapping on/off.  
-/bcar wingflapcount - Determines the number of flaps.
-/bcar wingdelay - Determines the flap speed.
+/bcar wingflapcount - Determines the number of flaps.  
+/bcar wingdelay - Determines the flap speed.  
 /bcar wingdelete - Removes the wings.  
