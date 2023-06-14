@@ -19,10 +19,10 @@
 /bcar versions - Shows you the version of BCAR+ you are using.
 
 ## [Animals Commands](https://github.com/DrBranestawm/BCAR/wiki/Animals)
-/bcar cat - Changes the reactions and sounds to cat realted ones.   
-/bcar dog - Changes the reactions and sounds to dog realted ones.   
-/bcar fox - Changes the reactions and sounds to fox realted ones.   
-/bcar mouse - Changes the reactions and sounds to mouse realted ones.   
+/bcar cat - Changes the reactions and sounds to cat related ones.   
+/bcar dog - Changes the reactions and sounds to dog related ones.   
+/bcar fox - Changes the reactions and sounds to fox related ones.   
+/bcar mouse - Changes the reactions and sounds to mouse related ones.   
 
 ## [Ear Commands](https://github.com/DrBranestawm/BCAR/wiki/Ear)
 /bcar ear1 - Saves the primary ears.  
